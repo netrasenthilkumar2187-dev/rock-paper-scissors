@@ -8,55 +8,6 @@
     <title>Rock Paper Scissors</title>
 
     <link rel="stylesheet" href="style.css">
-
-    <style>
-        /* Documentation Icon */
-        .documentation-icon {
-            position: fixed;
-            top: 20px;
-            right: 25px;
-
-            width: 45px;
-            height: 45px;
-
-            display: flex;
-            align-items: center;
-            justify-content: center;
-
-            background: white;
-            color: #333;
-            font-size: 23px;
-
-            border-radius: 50%;
-            text-decoration: none;
-            cursor: pointer;
-
-            box-shadow: 0 3px 10px rgba(0,0,0,0.15);
-            transition: 0.3s ease;
-            z-index: 1000;
-        }
-
-        .documentation-icon:hover {
-            transform: scale(1.12);
-            background: #e76f51;
-        }
-
-        .documentation-label {
-            position: fixed;
-            top: 72px;
-            right: 17px;
-
-            font-size: 11px;
-            color: #555;
-            background: white;
-
-            padding: 4px 8px;
-            border-radius: 5px;
-            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
-
-            z-index: 1000;
-        }
-    </style>
 </head>
 
 <body>
@@ -68,15 +19,12 @@
        class="documentation-icon"
        title="View Game Documentation"
        aria-label="Open Game Documentation">
-
         👁️
-
     </a>
 
     <span class="documentation-label">
         Documentation
     </span>
-
 
     <!-- Main Game -->
     <div class="game-container">
@@ -86,7 +34,6 @@
         <p class="subtitle">
             Choose your move and beat the computer!
         </p>
-
 
         <!-- Score Board -->
         <div class="score-board">
@@ -103,41 +50,31 @@
 
         </div>
 
-
         <!-- Game Choices -->
         <div class="choices">
 
             <button class="choice"
                     data-choice="rock"
                     aria-label="Choose rock">
-
                 🪨
                 <span>Rock</span>
-
             </button>
-
 
             <button class="choice"
                     data-choice="paper"
                     aria-label="Choose paper">
-
                 📄
                 <span>Paper</span>
-
             </button>
-
 
             <button class="choice"
                     data-choice="scissors"
                     aria-label="Choose scissors">
-
                 ✂️
                 <span>Scissors</span>
-
             </button>
 
         </div>
-
 
         <!-- Game Result -->
         <div class="result-box" aria-live="polite">
@@ -152,12 +89,10 @@
 
         </div>
 
-
         <!-- Reset Button -->
         <button id="reset-btn">
             Reset Game
         </button>
-
 
         <p class="footer">
             Made with HTML, CSS & JavaScript
@@ -165,8 +100,7 @@
 
     </div>
 
-
-    <!-- Existing Game JavaScript -->
+    <!-- Game JavaScript -->
     <script src="script.js"></script>
 
 </body>
